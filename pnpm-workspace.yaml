@@ -1,0 +1,10 @@
+# Wait 7 days before accepting newly published package versions (minutes).
+minimumReleaseAge: 10080
+
+# Only packages set to true may run code during installation.
+allowBuilds:
+  '@fortawesome/fontawesome-common-types': false
+  '@fortawesome/fontawesome-svg-core': false
+  '@fortawesome/free-solid-svg-icons': false
+  '@fortawesome/free-regular-svg-icons': false
+  fsevents: false
